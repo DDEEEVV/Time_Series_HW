@@ -1,3 +1,39 @@
+# Search trends and market movement
+
+[Analysis](study.py) · [Tests](test_study.py) · [Original work](forecasting_net_prophet.ipynb)
+
+Compare the strength of contemporaneous and lagged relationships in the saved Mercado Libre analysis.
+
+## What the results show
+
+Lagged search interest had a correlation of 0.0181 with hourly stock returns in the saved output. This provides little evidence for a simple linear relationship.
+
+## Explore the results
+
+Open `docs/index.html` in a browser after cloning. Choose a metric, filter rows by label and export the displayed data as CSV. The report works offline.
+
+To rebuild the report and run its tests from this directory, use Python 3.10+ with the standard library.
+
+```sh
+python3 study.py
+python3 -m unittest -v test_study
+```
+
+## Method and limits
+
+Read the original notebook correlation matrix without running Colab code. Squared correlation measures linear association in this sample. Lagged association alone cannot establish predictive value.
+
+**Data source** — Correlation output from forecasting_net_prophet.ipynb.
+
+## Project history
+
+This analysis extends the original coursework. The tests cover the new analysis and its documented fixtures. Legacy notebooks and integrations may require their original environment.
+
+The original notebook is available through the link above for inspection without execution.
+
+<details>
+<summary>Original project notes and credits</summary>
+
 # Time_Series_HW [Google Colab Code](forecasting_net_prophet.ipynb)
 ## Forecasting Net Prophet
 
@@ -191,3 +227,5 @@ mercado_sales_forecast_quarter = mercado_sales_forecast_quarter.rename(
 * Based on the forecast information generated above, I am producing a sales forecast for the finance division, giving them a number for expected total sales next quarter. Include best and worst case scenarios, to better help the finance team plan:
 
 ![Sales forecast scenarios](images/forecast_scenarios.png)
+
+</details>
